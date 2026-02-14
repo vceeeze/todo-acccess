@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Todo App
 
 A modern Todo application built with React, Tailwind CSS, and shadcn/ui.  
@@ -59,3 +60,6 @@ cd todo-app
 
 3. Start development server
    - npm run dev    
+=======
+# todo-acccess
+
